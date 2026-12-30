@@ -16,7 +16,7 @@ The first milestone establishes the responsive landing page and resource-categor
 Open `index.html` in any modern browser. No build step or package installation is required.
 
 ## Planned next steps
-1. Add GTU programme, semester and subject navigation.
+1. Add detailed subject resource pages and unit-wise navigation.
 2. Build subject and resource detail pages.
 3. Add a content-management workflow and Firebase integration when needed.
 4. Add search across actual resource records.

@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101b3d">
+  <meta name="description" content="NanoSoft Student Hub — organised study resources for GTU diploma students.">
+  <title>Student Hub | NanoSoft</title>
+  <style>
+    :root{--navy:#101b3d;--blue:#315eea;--sky:#eaf0ff;--ink:#17213b;--muted:#66718a;--line:#e6eaf2;--bg:#f7f9fd}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink)}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 36px));margin:auto}
+    header{background:var(--navy);color:#fff}.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:11px;font-weight:800;letter-spacing:-.3px}.mark{width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,#668cff,#315eea);display:grid;place-items:center;font-size:19px}
+    .brand small{display:block;color:#aebbe2;font-size:10px;font-weight:600;letter-spacing:1.6px;margin-top:2px}.navlink{font-size:13px;color:#dbe3ff}
+    .hero{padding:64px 0 70px;background:radial-gradient(ellipse at 85% 20%,#2c4fa8 0,transparent 38%),var(--navy);color:#fff}
+    .eyebrow{display:inline-flex;align-items:center;gap:8px;padding:7px 12px;border:1px solid #53689d;border-radius:30px;color:#dbe5ff;font-size:12px;font-weight:650}
+    .dot{width:7px;height:7px;border-radius:50%;background:#ffbf47}.hero h1{font-size:clamp(34px,7vw,58px);line-height:1.06;letter-spacing:-2px;max-width:720px;margin:22px 0 15px}
+    .hero p{max-width:610px;color:#c5d0ed;line-height:1.7;font-size:16px;margin:0 0 26px}.actions{display:flex;gap:12px;flex-wrap:wrap}
+    .btn{display:inline-flex;justify-content:center;align-items:center;padding:13px 18px;border-radius:12px;font-weight:750;font-size:14px}.primary{background:#fff;color:var(--navy)}.secondary{border:1px solid #687cae;color:#fff}
+    main{padding:36px 0 60px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:14px;margin-bottom:18px}.section-head h2{font-size:23px;letter-spacing:-.6px;margin:0 0 5px}.section-head p{margin:0;color:var(--muted);font-size:13px}
+    .badge{font-size:11px;color:#3154c8;background:var(--sky);padding:7px 10px;border-radius:30px;font-weight:750;white-space:nowrap}
+    .searchbox{display:flex;gap:10px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px 13px;margin:20px 0 22px;box-shadow:0 5px 20px #152b5b08}
+    .searchbox span{font-size:18px;color:#8490a8}.searchbox input{border:0;outline:0;width:100%;font:inherit;font-size:14px;color:var(--ink)}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:19px;min-height:164px;transition:transform .18s,box-shadow .18s}
+    .card:hover{transform:translateY(-3px);box-shadow:0 12px 30px #152b5b10}.icon{width:42px;height:42px;border-radius:13px;background:var(--sky);display:grid;place-items:center;font-size:20px;margin-bottom:14px}
+    .card h3{margin:0 0 7px;font-size:16px}.card p{margin:0;color:var(--muted);font-size:13px;line-height:1.55}.soon{display:inline-block;margin-top:13px;font-size:10px;font-weight:800;letter-spacing:.7px;color:#9a6a13;background:#fff4d8;padding:5px 8px;border-radius:20px}
+    .notice{margin-top:24px;padding:18px;border:1px solid #dce5ff;background:#f0f4ff;border-radius:15px;display:flex;gap:12px;align-items:flex-start}.notice strong{display:block;font-size:13px;margin-bottom:4px}.notice p{margin:0;color:#596783;font-size:12px;line-height:1.6}
+    footer{background:#fff;border-top:1px solid var(--line);padding:22px 0;color:var(--muted);font-size:12px}.foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    @media(max-width:760px){.grid{grid-template-columns:repeat(2,1fr)}.hero{padding:50px 0 56px}.hero h1{letter-spacing:-1.4px}}
+    @media(max-width:480px){.wrap{width:min(100% - 28px,1120px)}.grid{grid-template-columns:1fr}.section-head{align-items:flex-start;flex-direction:column}.nav{height:64px}.hero p{font-size:14px}}
+  </style>
+</head>
+<body>
+  <header><div class="wrap nav">
+    <a class="brand" href="#" aria-label="NanoSoft Student Hub home"><span class="mark">✦</span><span>Student Hub<small>A NANOSOFT PRODUCT</small></span></a>
+    <a class="navlink" href="#resources">Explore resources&nbsp; ↗</a>
+  </div></header>
+  <section class="hero"><div class="wrap">
+    <span class="eyebrow"><span class="dot"></span> Built for diploma learners</span>
+    <h1>Your studies, more organised.</h1>
+    <p>A focused learning space to discover subject-wise notes, important questions, practical support and academic resources — starting with GTU Diploma Computer Engineering.</p>
+    <div class="actions"><a class="btn primary" href="#resources">Explore study resources&nbsp; →</a><a class="btn secondary" href="#about">About Student Hub</a></div>
+  </div></section>
+  <main class="wrap" id="resources">
+    <div class="section-head"><div><h2>Explore learning resources</h2><p>Choose a resource category to get started.</p></div><span class="badge">SEMESTER 3 · PILOT</span></div>
+    <label class="searchbox"><span>⌕</span><input id="search" type="search" placeholder="Search resources..." aria-label="Search resource categories"></label>
+    <div class="grid" id="cards">
+      <article class="card" data-search="subject notes study material"><div class="icon">📘</div><h3>Subject Notes</h3><p>Clear, organised notes arranged subject-wise for quick revision.</p><span class="soon">COMING SOON</span></article>
+      <article class="card" data-search="important questions exam preparation"><div class="icon">✍️</div><h3>Important Questions</h3><p>Practice-focused questions to help plan your exam preparation.</p><span class="soon">COMING SOON</span></article>
+      <article class="card" data-search="previous year papers question papers"><div class="icon">📄</div><h3>Question Papers</h3><p>Find authorised past-paper resources and exam practice material.</p><span class="soon">COMING SOON</span></article>
+      <article class="card" data-search="syllabus curriculum subjects"><div class="icon">🗂️</div><h3>Syllabus & Subjects</h3><p>Keep track of subjects, units and the official curriculum.</p><span class="soon">COMING SOON</span></article>
+      <article class="card" data-search="practical programs lab assignments"><div class="icon">💻</div><h3>Practical Support</h3><p>Programming practice, lab preparation and practical guidance.</p><span class="soon">COMING SOON</span></article>
+      <article class="card" data-search="learning guides resources"><div class="icon">🌱</div><h3>Learning Guides</h3><p>Helpful guides and curated learning links for core concepts.</p><span class="soon">COMING SOON</span></article>
+    </div>
+    <div class="notice" id="about"><span>💡</span><div><strong>Starting small, growing together</strong><p>Student Hub is beginning with GTU Diploma Computer Engineering Semester 3. Resources will be added in stages and checked for accuracy and usage rights. The goal is to keep essential learning support accessible.</p></div></div>
+  </main>
+  <footer><div class="wrap foot"><span>© <span id="year"></span> NanoSoft Student Hub</span><span>Learn better. Build your future.</span></div></footer>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const search = document.getElementById('search');
+    const cards = [...document.querySelectorAll('.card')];
+    search.addEventListener('input', () => {
+      const term = search.value.trim().toLowerCase();
+      cards.forEach(card => card.hidden = !card.dataset.search.includes(term) && !card.innerText.toLowerCase().includes(term));
+    });
+  </script>
+</body>
+</html>

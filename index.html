@@ -1,92 +1,71 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101b3d">
-  <meta name="description" content="NanoSoft Student Hub — organised study resources for GTU diploma students.">
-  <title>Student Hub | NanoSoft</title>
-  <style>
-    :root{--navy:#101b3d;--blue:#315eea;--sky:#eaf0ff;--ink:#17213b;--muted:#66718a;--line:#e6eaf2;--bg:#f7f9fd}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink)}
-    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 36px));margin:auto}
-    header{background:var(--navy);color:#fff}.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:16px}
-    .brand{display:flex;align-items:center;gap:11px;font-weight:800;letter-spacing:-.3px}.mark{width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,#668cff,#315eea);display:grid;place-items:center;font-size:19px}
-    .brand small{display:block;color:#aebbe2;font-size:10px;font-weight:600;letter-spacing:1.6px;margin-top:2px}.navlink{font-size:13px;color:#dbe3ff}
-    .hero{padding:64px 0 70px;background:radial-gradient(ellipse at 85% 20%,#2c4fa8 0,transparent 38%),var(--navy);color:#fff}
-    .eyebrow{display:inline-flex;align-items:center;gap:8px;padding:7px 12px;border:1px solid #53689d;border-radius:30px;color:#dbe5ff;font-size:12px;font-weight:650}
-    .dot{width:7px;height:7px;border-radius:50%;background:#ffbf47}.hero h1{font-size:clamp(34px,7vw,58px);line-height:1.06;letter-spacing:-2px;max-width:720px;margin:22px 0 15px}
-    .hero p{max-width:610px;color:#c5d0ed;line-height:1.7;font-size:16px;margin:0 0 26px}.actions{display:flex;gap:12px;flex-wrap:wrap}
-    .btn{display:inline-flex;justify-content:center;align-items:center;padding:13px 18px;border-radius:12px;font-weight:750;font-size:14px}.primary{background:#fff;color:var(--navy)}.secondary{border:1px solid #687cae;color:#fff}
-    main{padding:36px 0 60px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:14px;margin-bottom:18px}.section-head h2{font-size:23px;letter-spacing:-.6px;margin:0 0 5px}.section-head p{margin:0;color:var(--muted);font-size:13px}
-    .badge{font-size:11px;color:#3154c8;background:var(--sky);padding:7px 10px;border-radius:30px;font-weight:750;white-space:nowrap}
-    .searchbox{display:flex;gap:10px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px 13px;margin:20px 0 22px;box-shadow:0 5px 20px #152b5b08}
-    .searchbox span{font-size:18px;color:#8490a8}.searchbox input{border:0;outline:0;width:100%;font:inherit;font-size:14px;color:var(--ink)}
-    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:19px;min-height:164px;transition:transform .18s,box-shadow .18s}
-    .card:hover{transform:translateY(-3px);box-shadow:0 12px 30px #152b5b10}.icon{width:42px;height:42px;border-radius:13px;background:var(--sky);display:grid;place-items:center;font-size:20px;margin-bottom:14px}
-    .card h3{margin:0 0 7px;font-size:16px}.card p{margin:0;color:var(--muted);font-size:13px;line-height:1.55}.soon{display:inline-block;margin-top:13px;font-size:10px;font-weight:800;letter-spacing:.7px;color:#9a6a13;background:#fff4d8;padding:5px 8px;border-radius:20px}
-    .notice{margin-top:24px;padding:18px;border:1px solid #dce5ff;background:#f0f4ff;border-radius:15px;display:flex;gap:12px;align-items:flex-start}.notice strong{display:block;font-size:13px;margin-bottom:4px}.notice p{margin:0;color:#596783;font-size:12px;line-height:1.6}
-    footer{background:#fff;border-top:1px solid var(--line);padding:22px 0;color:var(--muted);font-size:12px}.foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-    @media(max-width:760px){.grid{grid-template-columns:repeat(2,1fr)}.hero{padding:50px 0 56px}.hero h1{letter-spacing:-1.4px}}
-    @media(max-width:480px){.wrap{width:min(100% - 28px,1120px)}.grid{grid-template-columns:1fr}.section-head{align-items:flex-start;flex-direction:column}.nav{height:64px}.hero p{font-size:14px}}
-  
-/* StudyDesk visual system */
-:root{--sd-navy:#101b3d;--sd-blue:#315eea;--sd-bg:#f5f7fc;--sd-surface:#fff;--sd-ink:#17213b;--sd-muted:#68738b;--sd-line:#e4e9f2;--sd-soft:#edf2ff;--sd-shadow:0 12px 35px rgba(20,39,82,.07)}
-html[data-theme="dark"]{--sd-bg:#0d1425;--sd-surface:#151f34;--sd-ink:#edf2ff;--sd-muted:#aab6cc;--sd-line:#293650;--sd-soft:#1d2b49;color-scheme:dark}
-html{scroll-behavior:smooth}body{background:var(--sd-bg)!important;color:var(--sd-ink)!important;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif!important;transition:background .2s,color .2s}
-header{background:var(--sd-surface)!important;color:var(--sd-ink)!important;border-bottom:1px solid var(--sd-line);position:sticky;top:0;z-index:30;box-shadow:0 3px 18px rgba(20,39,82,.04)}
-header .nav{height:72px!important;display:flex;align-items:center;gap:20px}.sd-brand{display:flex;align-items:center;gap:9px;font-weight:800;min-width:0}.sd-brand img{width:156px;height:auto;display:block}.sd-brand small{display:block;color:var(--sd-muted)!important;font-size:9px!important;letter-spacing:1.55px;margin-top:3px}
-.sd-navlinks{display:flex;align-items:center;gap:22px;margin-left:auto}.sd-navlinks a{font-size:13px;font-weight:650;color:var(--sd-muted)!important}.sd-navlinks a:hover{color:var(--sd-blue)!important}.sd-actions{display:flex;align-items:center;gap:9px}.sd-iconbtn{width:38px;height:38px;border:1px solid var(--sd-line);border-radius:11px;background:var(--sd-surface);color:var(--sd-ink);font-size:17px;display:grid;place-items:center;cursor:pointer}.sd-menu{display:none}
-.card,.subject,.unit,.progress,.empty,.searchbox,.toolbar input,.tools input{background:var(--sd-surface)!important;color:var(--sd-ink)!important;border-color:var(--sd-line)!important;box-shadow:var(--sd-shadow)}.card p,.subject p,.unit ul,.hours,.crumb,.count{color:var(--sd-muted)!important}.card,.subject,.unit{border-radius:17px!important}.subject .icon,.card .icon{background:var(--sd-soft)!important}.status{background:var(--sd-soft)!important;color:var(--sd-blue)!important}.notice,.note,.panel{background:var(--sd-soft)!important;border-color:var(--sd-line)!important;color:var(--sd-ink)!important}.notice p,.note,.panel p{color:var(--sd-muted)!important}footer{background:var(--sd-surface)!important;color:var(--sd-muted)!important;border-color:var(--sd-line)!important}.btn.primary{background:var(--sd-blue)!important;color:#fff!important}input{color:var(--sd-ink)!important}input::placeholder{color:var(--sd-muted)!important}a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #78a1ff;outline-offset:3px}
-@media(max-width:680px){header .nav{height:64px!important}.sd-brand img{width:132px}.sd-navlinks{display:none;position:absolute;top:64px;left:0;right:0;padding:16px 20px;background:var(--sd-surface);border-bottom:1px solid var(--sd-line);box-shadow:var(--sd-shadow);flex-direction:column;align-items:flex-start;gap:16px}.sd-navlinks.open{display:flex}.sd-menu{display:grid}.sd-actions{margin-left:auto}.hero{padding-top:43px!important;padding-bottom:48px!important}.hero h1{font-size:clamp(32px,9vw,46px)!important}}
-</style>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#061b35">
+<meta name="description" content="StudyDesk — organised notes, exam-oriented questions and learning resources for GTU Diploma students.">
+<title>StudyDesk | Learn Better. Build Your Future.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/premium.css">
 </head>
-<body>
-  <header><div class="wrap nav">
-    <a class="sd-brand" href="index.html" aria-label="StudyDesk home"><img src="assets/studydesk-logo.svg" alt="StudyDesk"></a>
-    <a class="navlink" href="#resources">Explore resources&nbsp; ↗</a>
-  </div></header>
-  <section class="hero"><div class="wrap hero-layout">
-<div class="hero-copy"><span class="eyebrow"><span class="dot"></span> A SMARTER STUDY SPACE FOR DIPLOMA LEARNERS</span>
-<h1>Learn Better.<br>Prepare Smarter.<br><em>Build Your Future.</em></h1>
-<p>Find organised subject-wise notes, exam-oriented questions and important study resources — all in one place, built for GTU Diploma Computer Engineering learners.</p>
-<div class="actions"><a class="btn primary" href="subjects.html">Explore Subjects <b>→</b></a><a class="btn secondary" href="#resources">Explore Resources <b>↗</b></a></div>
-<div class="hero-proof"><span class="proof-icon">✦</span><span>Made for focused learning, clear revision and everyday progress.</span></div></div>
-<div class="hero-visual" aria-label="StudyDesk learning resources preview"><div class="visual-glow"></div><div class="visual-book">📖</div><div class="visual-title">Your Learning Space</div><div class="visual-subtitle">Everything organised. One step at a time.</div>
-<div class="visual-card"><span class="visual-icon">📘</span><span><b>Detailed Notes</b><small>Learn concepts with clarity</small></span><i>✓</i></div>
-<div class="visual-card"><span class="visual-icon">✍️</span><span><b>Questions & Answers</b><small>Practise exam-style answers</small></span><i>✓</i></div>
-<div class="visual-card"><span class="visual-icon">★</span><span><b>Important Questions</b><small>Plan focused revision</small></span><i>✓</i></div>
-<div class="visual-foot"><span>STUDYDESK</span><span>A NANOSOFT PRODUCT</span></div></div></div></section>
-<section class="quick-strip"><div class="wrap quick-grid"><div><b>06</b><span>Semester 3 Subjects</span></div><div><b>03</b><span>Core Resource Sections</span></div><div><b>GTU</b><span>Diploma Curriculum Focus</span></div><div><b>Mobile</b><span>Designed for learning anywhere</span></div></div></section>
-  <section class="quick-strip"><div class="wrap quick-grid">
-    <div><b>06</b><span>Semester 3 Subjects</span></div><div><b>03</b><span>Core Resource Sections</span></div><div><b>GTU</b><span>Diploma Curriculum Focus</span></div><div><b>Mobile</b><span>Designed for learning anywhere</span></div>
-  </div></section>
-  <main class="wrap" id="resources">
-    <div class="section-head"><div><h2>Explore learning resources</h2><p>Choose a resource category to get started.</p></div><span class="badge">SEMESTER 3 · PILOT</span></div>
-    <label class="searchbox"><span>⌕</span><input id="search" type="search" placeholder="Search resources..." aria-label="Search resource categories"></label>
-    <div class="grid" id="cards">
-      <article class="card" data-search="subject notes study material organised exam notes"><div class="icon">📘</div><h3>Study Notes</h3><p>Topic-wise notes with clear explanations, exam-writing structure and quick revision points.</p><a class="soon" href="notes.html">OPEN STUDY NOTES →</a></article>
-      <article class="card" data-search="important questions question bank exam preparation"><div class="icon">✍️</div><h3>Question Bank</h3><p>Explore our original practice questions, organised by subject, unit and marks.</p><a class="soon" href="question-bank.html">EXPLORE QUESTION BANK →</a></article>
-      <article class="card" data-search="saved questions bookmarks revision favourites"><div class="icon">★</div><h3>Saved Questions</h3><p>Keep your selected practice questions together for quick revision.</p><a class="soon" href="saved-questions.html">VIEW SAVED QUESTIONS →</a></article>
-      <article class="card" data-search="previous year papers question papers"><div class="icon">📄</div><h3>Question Papers</h3><p>Find authorised past-paper resources and exam practice material.</p><span class="soon">COMING SOON</span></article>
-      <article class="card" data-search="syllabus curriculum subjects"><div class="icon">🗂️</div><h3>Syllabus & Subjects</h3><p>Keep track of subjects, units and the official curriculum.</p><span class="soon">COMING SOON</span></article>
-      <article class="card" data-search="practical programs lab assignments"><div class="icon">💻</div><h3>Practical Support</h3><p>Programming practice, lab preparation and practical guidance.</p><span class="soon">COMING SOON</span></article>
-      <article class="card" data-search="learning guides resources"><div class="icon">🌱</div><h3>Learning Guides</h3><p>Helpful guides and curated learning links for core concepts.</p><span class="soon">COMING SOON</span></article>
-    </div>
-    <div class="notice" id="about"><span>💡</span><div><strong>Starting small, growing together</strong><p>Student Hub is beginning with GTU Diploma Computer Engineering Semester 3. Resources will be added in stages and checked for accuracy and usage rights. The goal is to keep essential learning support accessible.</p></div></div>
-  </main>
-  <section class="study-cta"><div class="wrap cta-inner"><div class="cta-mark">✦</div><div><h2>Make every study session count.</h2><p>Choose your subject and start building your understanding, one topic at a time.</p></div><a class="btn primary" href="subjects.html">Start Exploring <b>→</b></a></div></section>
-  <section class="study-cta"><div class="wrap cta-inner"><div class="cta-mark">✦</div><div><h2>Make every study session count.</h2><p>Choose your subject and start building your understanding, one topic at a time.</p></div><a class="btn primary" href="subjects.html">Start Exploring →</a></div></section>
-  <footer><div class="wrap foot"><span>© <span id="year"></span> NanoSoft Student Hub</span><span>Learn better. Build your future.</span></div></footer>
-  <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
-    const search = document.getElementById('search');
-    const cards = [...document.querySelectorAll('.card')];
-    search.addEventListener('input', () => {
-      const term = search.value.trim().toLowerCase();
-      cards.forEach(card => card.hidden = !card.dataset.search.includes(term) && !card.innerText.toLowerCase().includes(term));
-    });
-  </script>
-<script>(function(){const root=document.documentElement;const saved=localStorage.getItem('studydesk-theme');if(saved)root.dataset.theme=saved;document.querySelectorAll('header .nav').forEach(nav=>{if(nav.querySelector('.sd-actions'))return;const links=document.createElement('nav');links.className='sd-navlinks';links.innerHTML='<a href="index.html">Explore</a><a href="subjects.html">Semester 3</a><a href="subjects.html#subjects">Subjects</a><a href="question-bank.html">Question Bank</a><a href="notes.html">Study Notes</a><a href="saved-questions.html">Saved Questions</a><a href="index.html#resources">Resources</a>';const actions=document.createElement('div');actions.className='sd-actions';const theme=document.createElement('button');theme.className='sd-iconbtn';theme.type='button';theme.setAttribute('aria-label','Toggle dark mode');theme.textContent=root.dataset.theme==='dark'?'☀':'☾';theme.addEventListener('click',()=>{root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';localStorage.setItem('studydesk-theme',root.dataset.theme);theme.textContent=root.dataset.theme==='dark'?'☀':'☾'});const menu=document.createElement('button');menu.className='sd-iconbtn sd-menu';menu.type='button';menu.setAttribute('aria-label','Open navigation');menu.textContent='☰';menu.addEventListener('click',()=>links.classList.toggle('open'));actions.append(theme,menu);nav.append(links,actions)});})();</script></body>
-</html>
+<body class="home-page">
+<header class="home-header"><div class="wrap home-nav">
+<a class="brand" href="index.html" aria-label="StudyDesk home"><img src="assets/studydesk-logo.svg" alt="StudyDesk"></a>
+<nav class="home-links" id="homeLinks"><a class="active" href="index.html">Home</a><a href="subjects.html">Subjects</a><a href="notes.html">Study Notes</a><a href="question-bank.html">Question Bank</a><a href="#why-studydesk">About</a></nav>
+<div class="home-actions"><button class="sd-iconbtn home-theme" id="theme" type="button" aria-label="Toggle theme">☾</button><a class="btn home-signup" href="subjects.html">Explore Subjects <span>→</span></a><button class="sd-iconbtn sd-menu" id="menuToggle" type="button" aria-label="Open menu">☰</button></div>
+</div></header>
+<main>
+<section class="home-hero">
+<div class="wrap home-hero-grid">
+<div class="home-copy">
+<div class="home-kicker"><span></span> YOUR SMARTER STUDY SPACE</div>
+<h1>Learn Smarter.<br>Achieve More.<br><em>Shape Your Future.</em></h1>
+<p>Everything you need for your diploma journey — organised subject-wise notes, exam-ready answers and important questions, all in one place.</p>
+<div class="home-hero-buttons"><a class="btn gold-btn" href="subjects.html">Explore Subjects <b>→</b></a><a class="btn outline-btn" href="#how-it-works">Discover StudyDesk <b>▷</b></a></div>
+<div class="home-social-proof"><span class="proof-star">✦</span><span>Made for GTU Diploma learners. Designed for learning anywhere.</span></div>
+</div>
+<div class="home-art" aria-label="StudyDesk digital learning resources">
+<div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+<div class="art-book"><div class="book-cover"><span>SD</span><b>StudyDesk</b><small>LEARN • PRACTISE • GROW</small></div></div>
+<div class="floating-card progress-card"><div class="float-top"><span class="float-icon">✦</span><span>YOUR STUDY JOURNEY</span></div><strong>One topic at a time.</strong><div class="progress-track"><i></i></div><small>Learn • Revise • Improve</small></div>
+<div class="floating-card resource-float"><span class="float-round">✓</span><div><b>Exam-ready resources</b><small>Notes, Q&A and IMPs</small></div></div>
+<div class="art-caption">A NANOSOFT PRODUCT <span>✦</span></div>
+</div>
+</div>
+<div class="wrap home-featurebar">
+<div class="home-feature"><span class="feature-icon">▤</span><div><b>Structured Notes</b><small>Understand every unit clearly</small></div></div>
+<div class="home-feature"><span class="feature-icon">✎</span><div><b>Exam-oriented Q&A</b><small>Prepare complete answers</small></div></div>
+<div class="home-feature"><span class="feature-icon">★</span><div><b>Important Questions</b><small>Focus your revision</small></div></div>
+<div class="home-feature"><span class="feature-icon">◷</span><div><b>Learn Anywhere</b><small>Mobile-friendly experience</small></div></div>
+</div>
+</section>
+<section class="home-stats"><div class="wrap stats-grid"><div><b>06</b><span>Semester 3 Subjects</span></div><div><b>03</b><span>Resource Categories</span></div><div><b>GTU</b><span>Diploma Curriculum</span></div><div><b>24/7</b><span>Learn at Your Pace</span></div></div></section>
+<section class="home-section wrap" id="courses">
+<div class="home-section-heading"><div><span class="section-kicker">EXPLORE YOUR STUDIES</span><h2>Semester 3 Subjects</h2><p>Choose a subject and find the resources you need to move forward.</p></div><a class="text-link" href="subjects.html">View All Subjects <b>→</b></a></div>
+<div class="home-subject-grid">
+<a class="home-subject-card" href="data-structures.html"><span class="subject-icon icon-blue">⌘</span><small>DI03000021</small><h3>Data Structures</h3><p>Explore data organisation, algorithms and problem-solving concepts.</p><b class="subject-link">Explore subject →</b></a>
+<a class="home-subject-card" href="rdbms.html"><span class="subject-icon icon-green">▦</span><small>DI03000031</small><h3>Relational Database Management System</h3><p>Learn database concepts, SQL queries and PL/SQL fundamentals.</p><b class="subject-link">Explore subject →</b></a>
+<a class="home-subject-card" href="operating-systems.html"><span class="subject-icon icon-gold">▣</span><small>DI03000041</small><h3>Fundamentals of Operating System</h3><p>Understand processes, memory, files and operating system concepts.</p><b class="subject-link">Explore subject →</b></a>
+<a class="home-subject-card" href="fos-resources.html"><span class="subject-icon icon-purple">⌁</span><small>RESOURCE LIBRARY</small><h3>FOS Notes & Question Bank</h3><p>Access the organised notes, Q&A and important question library.</p><b class="subject-link">Open resource library →</b></a>
+</div>
+<div class="home-all-subjects"><a class="btn navy-btn" href="subjects.html">Browse All Semester 3 Subjects <span>→</span></a></div>
+</section>
+<section class="home-why" id="why-studydesk"><div class="wrap why-grid">
+<div class="why-visual"><div class="why-photo-card"><div class="why-big-icon">✦</div><div class="why-visual-title">Your learning.<br><strong>Your progress.</strong></div><div class="why-chips"><span>NOTES</span><span>Q&A</span><span>IMPs</span></div></div><div class="why-stamp"><b>01</b><small>ONE STUDY<br>SPACE</small></div></div>
+<div class="why-copy"><span class="section-kicker">WHY CHOOSE STUDYDESK</span><h2>We make learning<br><em>clearer and simpler.</em></h2><p>StudyDesk brings essential learning resources together in a clean, organised experience made for diploma students.</p>
+<ul><li><i>✓</i> Subject-wise and unit-wise organisation</li><li><i>✓</i> Exam-oriented notes and model answers</li><li><i>✓</i> Easy access from your Android phone</li><li><i>✓</i> A growing library of useful study resources</li></ul>
+<a class="btn navy-btn" href="subjects.html">Know Your Subjects <b>→</b></a>
+</div></div></section>
+<section class="home-cta-wrap wrap" id="how-it-works"><div class="home-cta"><div class="cta-emblem">✦</div><div class="cta-copy"><span>YOUR NEXT STEP STARTS HERE</span><h2>Make every study session count.</h2><p>Choose your subject, explore your resources and keep moving towards your goals.</p></div><a class="btn gold-btn" href="subjects.html">Start Learning <b>→</b></a></div></section>
+</main>
+<footer class="home-footer"><div class="wrap footer-main"><div class="footer-brand"><img src="assets/studydesk-logo.svg" alt="StudyDesk"><p>Organised learning resources for a brighter academic journey.</p><small>A NANOSOFT PRODUCT</small></div><div><b>Quick Links</b><a href="index.html">Home</a><a href="subjects.html">Subjects</a><a href="notes.html">Study Notes</a><a href="question-bank.html">Question Bank</a></div><div><b>Semester 3</b><a href="data-structures.html">Data Structures</a><a href="rdbms.html">RDBMS</a><a href="operating-systems.html">Operating Systems</a><a href="fos-resources.html">FOS Resources</a></div><div><b>Explore</b><a href="saved-questions.html">Saved Questions</a><a href="#why-studydesk">About StudyDesk</a><a href="README.md">Project Information</a></div></div><div class="wrap footer-bottom"><span>© <span id="year"></span> StudyDesk. All rights reserved.</span><span>Learn Better. Build Your Future.</span></div></footer>
+<script>
+const root=document.documentElement,theme=document.getElementById('theme'),menu=document.getElementById('menuToggle'),links=document.getElementById('homeLinks');
+const saved=localStorage.getItem('studydesk-theme');if(saved)root.dataset.theme=saved;
+theme.textContent=root.dataset.theme==='dark'?'☀':'☾';
+theme.addEventListener('click',()=>{root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';localStorage.setItem('studydesk-theme',root.dataset.theme);theme.textContent=root.dataset.theme==='dark'?'☀':'☾'});
+menu.addEventListener('click',()=>links.classList.toggle('open'));
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body></html>

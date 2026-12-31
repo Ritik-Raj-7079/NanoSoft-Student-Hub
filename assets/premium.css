@@ -82,3 +82,12 @@ html[data-theme=dark] .home-section,html[data-theme=dark] .home-why{background:v
     margin-right:auto!important;
   }
 }
+
+
+/* Dark-mode homepage background must extend edge-to-edge behind wrapped sections */
+html[data-theme="dark"] body.home-page{
+  background:var(--sd-bg)!important;
+}
+html[data-theme="dark"] body.home-page .home-section{
+  background:transparent!important;
+}

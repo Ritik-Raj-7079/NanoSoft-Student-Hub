@@ -234,3 +234,34 @@ These are proposed logical collections, not deployed database structures. Securi
 - **M5 onward:** Admin/content management, study tools, AI assistant, community, notifications, monetisation and expansion.
 
 **Account experience decision:** Accounts will be optional for browsing. Students can create an account when they want personal features and cross-device synchronisation. No real authentication or collection of student data is enabled yet.
+
+
+## M1 implementation update — shared global navigation (1 January 2027)
+
+Implemented a reusable navigation component and connected it to all 14 current HTML pages:
+- `assets/navigation.js` — builds the shared page-aware navigation, accessible mobile menu, dropdown groups, theme toggle and account entry.
+- `assets/premium.css` — responsive styling for desktop navigation and the small-screen mobile drawer/dropdowns.
+- All existing homepage, subject, resource and utility pages now load the shared navigation script.
+
+Navigation groups now reflect the agreed sitemap:
+- Home
+- Academics: Branches, Semesters, Subjects, GTU Syllabus
+- Study Resources: Study Notes, Question Bank, Question Paper Repository, E-books
+- Learn: Virtual Labs, Tutorials, Videos
+- About: About Us, Contact
+
+**Honest implementation boundary:** Branches, Semesters, Question Paper Repository, GTU Syllabus, E-books, VLabs, Tutorials, Videos and Contact are marked “Coming soon” in the menu until their real pages and functionality are built. They are not represented as working links. The Account entry is also marked “Coming soon”; no authentication is active yet. Existing resource pages remain reachable through their existing routes and their content has not been replaced by placeholders.
+
+**Commits:**
+- `18a8a265` — shared navigation script.
+- `76df6116` — shared navigation styles.
+- Navigation script included on all 14 existing pages (some deployment runs were cancelled by newer pushes; the latest push must be checked).
+
+**Next M1 tasks:**
+1. Verify the final deployment and inspect the shared navigation on Android at 320px–430px.
+2. Check menu open/close, dropdowns, theme persistence, page-aware active states and all existing page interactions.
+3. Build the actual Branches → Semesters → Subjects hierarchy and breadcrumb flow.
+4. Implement the missing sitemap pages one by one; do not remove or orphan existing resource pages.
+5. Collect user visual feedback before marking M1 accepted.
+
+**Student account architecture:** Account/profile requirements remain scheduled for M4. The navigation shows a clearly labelled “Coming soon” account entry only; no student data is collected and no sign-in simulation is presented.

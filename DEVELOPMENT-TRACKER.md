@@ -355,3 +355,16 @@ Deployment must be verified before treating the change as live.
 **Commits:** Homepage `848167f`; styles `0c178c3`.
 
 **Verification:** Source committed. Deployment and Android visual review are pending. Confirm that the global navigation script does not introduce a duplicate homepage navigation or an Explore Subjects button after page load.
+
+
+## Navigation menu and search-first resource pages — 1 January 2027
+
+**Implemented:**
+- Improved the shared responsive menu button with a clear Menu/Close label, recognisable icon, larger touch target, high-contrast navy/gold styling and visible keyboard focus.
+- Study Notes page now starts with an empty results area and guidance. Results appear only after the visitor searches or selects a subject/unit filter. Query-string preset filters continue to work.
+- Question Bank now starts with an empty results area and guidance. Results appear only after the visitor searches or selects subject/unit/marks filters. Query-string preset filters continue to work.
+- Empty-state messaging distinguishes the initial state from a search with no matches.
+
+**Commits:** navigation `4049836`; notes `823e777`; question bank `5604162`; shared styling `6390c18`.
+
+**Verification:** Navigation and notes deployments completed successfully. Question Bank workflow was still in progress at the last check; shared CSS has no workflow run associated with its commit yet. Final cross-page and Android verification remain pending.

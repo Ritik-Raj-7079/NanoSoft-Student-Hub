@@ -76,3 +76,37 @@ This document is the source of truth for milestone planning. Update it after eac
 ## Current next action
 
 Continue M1 with a page-by-page audit and issue list. Do not begin authentication, payments, AI APIs, or other advanced backend features until the foundation and resource-library architecture are agreed and stable.
+
+
+## M1 — Page-by-page source audit (1 January 2027)
+
+**Repository audit completed; Android visual verification is still pending.**
+
+Pages and shared assets inspected:
+- Homepage: `index.html`
+- Subject directory: `subjects.html`
+- Subject overview pages: `data-structures.html`, `rdbms.html`, `operating-systems.html`
+- Resource libraries: `ds-resources.html`, `rdbms-resources.html`, `fos-resources.html`, `cn-resources.html`, `def-resources.html`, `rwpd-resources.html`
+- Utility pages: `notes.html`, `question-bank.html`, `saved-questions.html`
+- Shared styling and scripting: `assets/site.css`, `assets/site.js`, `assets/premium.css`
+
+**Confirmed from source:**
+- All six resource-library pages include a mobile viewport declaration, StudyDesk logo, three resource tabs, search, an `All Units` filter, and a unit-wise table.
+- The resource tables use a horizontally scrollable wrapper on narrow screens rather than forcing the whole page wider.
+- Notes tables include a coverage column; Q&A and IMPORTANTs omit that column.
+- Resource rows do not contain fake PDF download links. Until real PDFs are uploaded, the PDF column clearly says the resource is not published.
+- The resource pages share a common underlying structure, but their page-specific CSS/markup is still duplicated.
+- The theme script injects common navigation and a dark-mode control. This needs real-device interaction testing; source inspection alone cannot confirm the rendered result.
+
+**Issues to resolve before M1 acceptance:**
+1. Review the rendered header and mobile menu on every page; several pages have different original header markup and may show duplicate or crowded navigation.
+2. Check 320px–430px screen widths, especially resource tables, tabs, filter controls, and footer spacing.
+3. Check light/dark mode on all six resource pages, including table headers, row hover states, buttons, and the page background.
+4. Review the subject directory's older card/header styling against the approved homepage design.
+5. Check every navigation link and interactive control, including search, unit filters, tabs, saved-question actions, and theme persistence.
+6. Review keyboard focus, accessible labels, contrast, and touch target sizes.
+7. Confirm no horizontal overflow outside the intentionally scrollable resource tables.
+
+**Deployment verification:** GitHub Actions completed successfully for the latest navigation/footer commit `8e6005d8` (run 84), dark-mode toggle commit `4c897979` (run 83), and tracker commit `a80ed558` (run 79). This confirms workflow success, not full visual acceptance.
+
+**Next action:** Complete a focused mobile navigation and responsive-layout correction pass, then ask for Android review before declaring M1 complete.

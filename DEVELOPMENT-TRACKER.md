@@ -317,3 +317,24 @@ Updated `semesters.html` based on Android review:
 Commit: `c6f96dfc`.
 
 Deployment must be verified before treating the change as live.
+
+
+## Homepage audience and personalisation update — 1 January 2027
+
+**Decision:** StudyDesk's homepage must welcome learners across branches, semesters, subjects and institutions as the platform expands. It must not imply that every visitor is a Computer Engineering Semester 3 student.
+
+**Implemented:**
+- Replaced Semester 3-specific homepage headline and messaging with inclusive, learner-centred content.
+- Removed fixed Semester 3 subject cards and fixed subject-count statistics from the homepage.
+- Added a general learning-path section explaining Branch → Semester → Subjects.
+- Added discovery cards for practice, study notes and academic browsing.
+- Added an optional local profile-personalisation hook: if a studydesk-profile preference object exists in browser localStorage, the homepage can display the learner's name, branch and semester. This is a preparatory local-only hook, not account authentication or cloud profile storage.
+- Kept the shared design system and responsive layout.
+
+**Commits:**
+- Homepage content and structure: af15d4e38e7a9fd49e25f46a0837f50b889495fa
+- Homepage responsive styling: 27984ecc6fbc80f5e99c3522adb370a1798f094c
+
+**Not yet implemented:** Real user accounts, profile editor, cross-device personalisation, dynamic branch/semester/subject data, and backend profile storage. These remain part of the planned account/dashboard and academic expansion milestones.
+
+**Verification:** Source changes committed. GitHub Actions deployment and Android visual review still need verification.

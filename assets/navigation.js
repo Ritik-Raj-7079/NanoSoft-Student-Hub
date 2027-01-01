@@ -45,7 +45,7 @@
   dropdowns.forEach(current=>current.addEventListener('toggle',()=>{
     if(current.open)dropdowns.forEach(other=>{if(other!==current)other.open=false});
   }));
-  menu.addEventListener('click',()=>{const open=nav.classList.toggle('is-open');menu.setAttribute('aria-expanded',String(open));menu.innerHTML=open?'✕ <span>Close</span>':'☰ <span>Menu</span>'});
-  document.addEventListener('click',(e)=>{if(!header.contains(e.target)){nav.classList.remove('is-open');menu.setAttribute('aria-expanded','false');menu.innerHTML='☰ <span>Menu</span>'}});
+  menu.addEventListener('click',()=>{const open=nav.classList.toggle('is-open');menu.setAttribute('aria-expanded',String(open));menu.innerHTML=open?'<span class="sd-menu-icon" aria-hidden="true">✕</span><span class="sd-menu-label">Close</span>':'<span class="sd-menu-icon" aria-hidden="true">☰</span><span class="sd-menu-label">Menu</span>'});
+  document.addEventListener('click',(e)=>{if(!header.contains(e.target)){nav.classList.remove('is-open');menu.setAttribute('aria-expanded','false');menu.innerHTML='<span class="sd-menu-icon" aria-hidden="true">☰</span><span class="sd-menu-label">Menu</span>'}});
   nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('is-open');menu.setAttribute('aria-expanded','false');menu.innerHTML='☰ <span>Menu</span>'}));
 })();

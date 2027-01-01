@@ -110,3 +110,78 @@ Pages and shared assets inspected:
 **Deployment verification:** GitHub Actions completed successfully for the latest navigation/footer commit `8e6005d8` (run 84), dark-mode toggle commit `4c897979` (run 83), and tracker commit `a80ed558` (run 79). This confirms workflow success, not full visual acceptance.
 
 **Next action:** Complete a focused mobile navigation and responsive-layout correction pass, then ask for Android review before declaring M1 complete.
+
+
+## Product information architecture — user-approved page requirements (1 January 2027)
+
+The handwritten StudyDesk page list is now the required product sitemap. The crossed-out third entry is treated as cancelled and is not included.
+
+### Primary navigation and page hierarchy
+
+1. **Home**
+   - Main landing page with clear entry points to branches, resources, learning tools and platform information.
+2. **Branches**
+   - List available diploma/engineering branches.
+   - Selecting a branch opens its available semesters.
+3. **Semesters**
+   - Display semesters available within the selected branch.
+   - Selecting a semester opens its subject directory.
+4. **Subjects**
+   - List subjects for the selected branch and semester.
+   - Each subject page provides its syllabus and subject-specific learning resources.
+5. **Study Notes**
+   - Browse notes by branch → semester → subject → unit/chapter.
+   - Search and filter resources; open or download only genuinely published files.
+6. **Question Bank**
+   - Search and filter questions by branch, semester, subject, unit and marks.
+   - Provide model answers where published; support practice and saved questions.
+7. **Question Paper Repository**
+   - Organise previous/model question papers by branch, semester, subject and exam/session.
+   - Show paper metadata and only working view/download actions.
+8. **GTU Syllabus**
+   - Browse the prescribed syllabus by branch, semester and subject.
+   - Provide official syllabus references/files with course code and applicable scheme/version.
+9. **Virtual Labs (VLabs)**
+   - Provide practical, interactive browser-based learning experiments.
+   - Each lab should include objectives, instructions, safe simulation, expected observations and completion state.
+10. **Tutorials**
+    - Structured step-by-step lessons organised by subject and topic, with examples and practice.
+11. **Videos**
+    - Curated topic-wise educational video library with title, subject, duration/source and accessible playback.
+12. **About Us**
+    - Explain StudyDesk, its purpose, NanoSoft relationship, editorial approach and transparency.
+13. **Contact**
+    - Provide a usable contact form or clearly listed support channel, validation, success/error states and privacy notice.
+14. **E-books**
+    - Browse digital books by subject/category with author, description, format and lawful access/view/download details.
+
+### Navigation grouping (to avoid an overcrowded phone header)
+
+- **Home**
+- **Academics**: Branches → Semesters → Subjects → GTU Syllabus
+- **Study Resources**: Study Notes, Question Bank, Question Paper Repository, E-books
+- **Learn**: Virtual Labs, Tutorials, Videos
+- **About**: About Us, Contact
+
+On mobile, use a clear menu/drawer with these same labelled groups. Do not hide important destinations behind unexplained icons or duplicate links.
+
+### Cross-page requirements
+
+- Keep the selected branch, semester and subject context visible in breadcrumbs and page headings.
+- Use consistent search/filter patterns, page titles, empty states and resource cards/tables.
+- Add a clear path back up the hierarchy (subject → semester → branch).
+- Do not display dead links, placeholder downloads or content as published when it is not available.
+- Distinguish official GTU syllabus/papers from StudyDesk-created notes, practice questions and tutorials.
+- Build responsive, touch-friendly pages for Android first; desktop layouts must remain usable too.
+- Add authentication, student progress, admin publishing and other backend-dependent functions in later milestones, not as fake front-end controls.
+
+### Implementation sequence
+
+1. Refactor the shared header/navigation to match the sitemap and work on small screens.
+2. Build the Branches → Semesters → Subjects hierarchy and breadcrumbs.
+3. Standardise subject pages and the Study Notes / Question Bank / Question Paper / Syllabus resource experience.
+4. Build E-books, Tutorials, Videos and Virtual Labs as distinct, searchable libraries.
+5. Complete About Us and Contact.
+6. Add backend publishing, student accounts and advanced features only after the core page flows are stable.
+
+**Status:** Sitemap and functional expectations recorded. Individual pages and their complete functionality are not yet implemented or accepted. The next development task is the shared navigation and academic hierarchy, followed by page-by-page implementation and Android verification.

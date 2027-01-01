@@ -338,3 +338,20 @@ Deployment must be verified before treating the change as live.
 **Not yet implemented:** Real user accounts, profile editor, cross-device personalisation, dynamic branch/semester/subject data, and backend profile storage. These remain part of the planned account/dashboard and academic expansion milestones.
 
 **Verification:** Source changes committed. GitHub Actions deployment and Android visual review still need verification.
+
+
+## Homepage feature-first layout update — 1 January 2027
+
+**Decision:** The homepage should clearly present the platform's offerings (Study Resources, Question Bank, Academic Explorer, Virtual Labs, Video Library, Tutorials, Question Papers, GTU Syllabus and E-books). It should not lead with an Explore Subjects CTA or a single-branch/semester subject listing.
+
+**Implemented:**
+- Replaced the homepage's learning-path-first section with a feature catalogue.
+- Added feature cards for all planned platform offerings. Existing features link to their available pages; features not yet built are clearly labelled Coming Soon and are not fake links.
+- Removed Explore Subjects CTAs from the homepage hero/header and replaced them with Explore StudyDesk/Explore Features anchors.
+- Updated the homepage call-to-action copy and the Why StudyDesk link.
+- Reorganised the footer into Platform, Learn and StudyDesk groups, removing the Semester 3-specific column.
+- Added responsive feature-grid and footer styling for phone and tablet widths.
+
+**Commits:** Homepage `848167f`; styles `0c178c3`.
+
+**Verification:** Source committed. Deployment and Android visual review are pending. Confirm that the global navigation script does not introduce a duplicate homepage navigation or an Explore Subjects button after page load.

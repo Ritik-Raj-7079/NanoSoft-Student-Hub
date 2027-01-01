@@ -368,3 +368,21 @@ Deployment must be verified before treating the change as live.
 **Commits:** navigation `4049836`; notes `823e777`; question bank `5604162`; shared styling `6390c18`.
 
 **Verification:** Navigation and notes deployments completed successfully. Question Bank workflow was still in progress at the last check; shared CSS has no workflow run associated with its commit yet. Final cross-page and Android verification remain pending.
+
+
+## Academic directory next step — subject directory refresh (1 January 2027)
+
+**Implemented:**
+- Rebuilt `subjects.html` using the shared StudyDesk directory design and shared navigation, replacing its older standalone header and inline navigation.
+- Added a consistent academic breadcrumb and a clear Computer Engineering / Semester 3 context for the current pilot pathway.
+- Added six subject cards with concise descriptions and direct links to their existing subject resource pages.
+- Added subject search and a no-results state.
+- Added a graceful unavailable-pathway state when an unsupported branch query is supplied, rather than silently showing Computer Engineering subjects.
+- Updated the Semester 3 card to pass branch and semester context into the subject directory.
+- Confirmed that all six linked subject resource HTML files exist in the repository.
+
+**Commits:** `subjects.html` `eb48baf`; semester route `b835533`.
+
+**Next:** Review branch/semester query handling and convert the pilot directory into data-driven branch → semester → subject routing as additional branches and semesters are added. Then begin the resource-library consolidation and actual PDF production/upload workflow.
+
+**Verification:** Source committed; GitHub Actions deployment and Android review are still required before marking this step complete.

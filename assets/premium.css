@@ -246,3 +246,11 @@ html[data-theme=dark] .home-path-label,html[data-theme=dark] .home-discovery-car
 @media(max-width:850px){.home-platform-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.home-footer .footer-main{grid-template-columns:repeat(2,minmax(0,1fr));gap:25px}}
 @media(max-width:520px){.home-platform-grid{grid-template-columns:1fr}.home-platform-card{min-height:210px}.home-footer .footer-main{grid-template-columns:1fr 1fr;gap:22px 15px}.home-footer .footer-brand{grid-column:1/-1}}
 html[data-theme=dark] .home-platform-card{background:var(--sd-surface)}html[data-theme=dark] .home-platform-card.upcoming{background:var(--sd-soft)}html[data-theme=dark] .home-platform-card>b{color:var(--sd-gold)}
+
+/* Clear, thumb-friendly mobile menu control */
+.sd-global-menu{min-width:94px!important;height:46px!important;padding:0 14px!important;border:1px solid rgba(245,197,27,.65)!important;border-radius:12px!important;background:rgba(245,197,27,.13)!important;color:#fff!important;font-size:14px!important;font-weight:800!important;box-shadow:0 3px 10px rgba(0,0,0,.12)}
+.sd-global-menu:focus-visible{outline:3px solid #f5c51b;outline-offset:3px}
+.sd-menu-icon{font-size:19px;line-height:1}.sd-menu-label{font-size:13px;letter-spacing:.2px}
+@media(max-width:900px){.sd-global-menu{display:flex;align-items:center;justify-content:center;gap:9px;min-width:100px!important;min-height:46px!important}}
+@media(max-width:420px){.sd-global-menu{min-width:88px!important;padding:0 11px!important}.sd-global-inner{gap:8px}}
+/* Search-first resource listings: empty until the visitor chooses a filter or searches */

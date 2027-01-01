@@ -185,3 +185,52 @@ On mobile, use a clear menu/drawer with these same labelled groups. Do not hide 
 6. Add backend publishing, student accounts and advanced features only after the core page flows are stable.
 
 **Status:** Sitemap and functional expectations recorded. Individual pages and their complete functionality are not yet implemented or accepted. The next development task is the shared navigation and academic hierarchy, followed by page-by-page implementation and Android verification.
+
+
+## Student accounts and individual profiles — product requirement (1 January 2027)
+
+Student accounts are a core platform feature, not merely a later cosmetic profile page. The platform must support an individual, private learning space for each registered student.
+
+### Student-facing account experience
+
+- **Create account / Sign in / Sign out:** secure authentication, clear validation, password reset and email verification.
+- **My Profile:** display name, verified email and optional academic details such as branch, semester and preferred subjects. Collect only information needed to operate the service; do not request home address, date of birth or phone number without a clear, justified need.
+- **My Dashboard:** personalised welcome, selected academic pathway, recently opened resources, saved resources, study progress and useful next steps.
+- **My Learning:** bookmarks, completed units/topics, revision progress and learning history.
+- **My Question Bank:** saved questions, practice attempts and results when those features are implemented.
+- **Preferences:** theme and notification preferences, with clear controls.
+- **Account settings:** edit profile, change/reset password, sign out and request account deletion.
+
+### Privacy and access rules
+
+- Browsing public learning resources should remain possible without creating an account.
+- Sign-in is required only for features that need personal persistence or identity, such as cloud bookmarks, synced progress and personal history.
+- Each student must only be able to read and change their own private profile and learning records.
+- Authentication credentials must be handled by a trusted authentication provider; never store plain-text passwords.
+- Enforce access control in the backend/database security rules, not only by hiding UI elements.
+- Do not put private student data, credentials, API secrets or privileged admin keys in client-side JavaScript or the public repository.
+- Provide a clear privacy notice, data minimisation, secure sign-out and an account deletion process.
+- Admin privileges must be separate from ordinary student accounts and must never be granted by a user-editable profile field.
+
+### Proposed technical direction (to be validated before implementation)
+
+Use Firebase Authentication for identity and Cloud Firestore for per-user profile and learning data, subject to confirming the Firebase project, configuration, security rules, privacy requirements and ongoing costs. The static GitHub Pages site can remain the public front end initially, but private data must be accessed only through authenticated, rules-protected services. A static front-end-only login mockup is not an acceptable account implementation.
+
+Suggested data separation:
+- `users/{uid}`: minimum profile and preferences for that authenticated UID.
+- `users/{uid}/bookmarks/{resourceId}`: that user's saved resources.
+- `users/{uid}/progress/{itemId}`: that user's learning progress.
+- `users/{uid}/activity/{activityId}`: limited, useful recent activity with a retention policy.
+- Question attempts/results stored under the authenticated user's namespace when that feature is built.
+
+These are proposed logical collections, not deployed database structures. Security rules and schema must be reviewed before any real student data is collected.
+
+### Updated milestone placement
+
+- **M1:** Global navigation, page hierarchy, responsive foundation and public pages.
+- **M2:** Academic resource libraries and verified resource publishing.
+- **M3:** Practice and examination tools.
+- **M4:** Student accounts, individual profiles and personalised dashboard. Account requirements and privacy boundaries are included in architecture planning from the beginning so earlier pages can integrate cleanly.
+- **M5 onward:** Admin/content management, study tools, AI assistant, community, notifications, monetisation and expansion.
+
+**Account experience decision:** Accounts will be optional for browsing. Students can create an account when they want personal features and cross-device synchronisation. No real authentication or collection of student data is enabled yet.

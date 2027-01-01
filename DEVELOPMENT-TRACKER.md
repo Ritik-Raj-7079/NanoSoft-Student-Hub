@@ -284,3 +284,22 @@ Shared directory styling was added to `assets/premium.css`.
 - Add breadcrumb/context consistency and query-aware routing when more branches and semesters are introduced.
 - Verify navigation, search, light/dark theme and page rendering on Android after the latest deployment succeeds.
 - Do not mark the hierarchy complete until these flows are tested end to end.
+
+
+## Android screenshot review — academic directory styling correction (1 January 2027)
+
+User supplied Android screenshots of `branches.html` and `semesters.html`. The pages were rendering as largely unstyled text: the cards, spacing, typography, and directory layout were not being applied as intended.
+
+**Correction committed:**
+- Added dedicated stylesheet `assets/directory.css` with complete mobile-first styling, card layouts, spacing, typography, search controls, footer and dark-mode variants.
+- Linked the stylesheet from both `branches.html` and `semesters.html`, with a version query string to reduce stale browser-cache issues.
+- Kept the shared global navigation and existing page content.
+
+Commits:
+- `6d71e36d` — dedicated directory stylesheet.
+- `7517421b` — link stylesheet on Branches.
+- `a0a67133` — link stylesheet on Semesters.
+
+**Deployment:** GitHub Actions run `53156891695` (run 114) was pending at the time of this tracker update. Do not treat the fix as live until the run completes successfully.
+
+**Android re-test required:** Reopen both directory pages after successful deployment. If the browser still shows the old layout, refresh the page once to load the versioned stylesheet. Confirm card layout, typography, spacing, mobile search, and dark mode before proceeding.

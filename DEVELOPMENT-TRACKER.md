@@ -303,3 +303,17 @@ Commits:
 **Deployment:** GitHub Actions run `53156891695` (run 114) was pending at the time of this tracker update. Do not treat the fix as live until the run completes successfully.
 
 **Android re-test required:** Reopen both directory pages after successful deployment. If the browser still shows the old layout, refresh the page once to load the versioned stylesheet. Confirm card layout, typography, spacing, mobile search, and dark mode before proceeding.
+
+
+## Semester directory refinement (1 January 2027)
+
+Updated `semesters.html` based on Android review:
+- Removed the semester search field; the six fixed semester choices do not need search.
+- Reordered the semester cards numerically: Semester 1, 2, 3, 4, 5, 6.
+- Kept Semester 3 as the only currently available pilot and retained the clear coming-soon labels for the others.
+- Removed the now-unneeded search/filter script and empty-results message.
+- Bumped the directory stylesheet query version to reduce stale mobile browser cache.
+
+Commit: `c6f96dfc`.
+
+Deployment must be verified before treating the change as live.

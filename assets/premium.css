@@ -91,3 +91,52 @@ html[data-theme="dark"] body.home-page{
 html[data-theme="dark"] body.home-page .home-section{
   background:transparent!important;
 }
+
+
+/* Dark-mode consistency pass — shared surfaces across every StudyDesk page */
+html[data-theme="dark"] body,
+html[data-theme="dark"] .home-page{background:var(--sd-bg)!important;color:var(--sd-ink)!important}
+html[data-theme="dark"] .home-section,
+html[data-theme="dark"] .home-section-heading h2{color:var(--sd-ink)!important}
+html[data-theme="dark"] .home-subject-card,
+html[data-theme="dark"] .home-section .home-subject-card,
+html[data-theme="dark"] .home-section .card,
+html[data-theme="dark"] .home-section .subject,
+html[data-theme="dark"] .home-section .unit,
+html[data-theme="dark"] .home-section .panel,
+html[data-theme="dark"] .home-section .resource-panel{background:var(--sd-surface)!important;border-color:var(--sd-line)!important;color:var(--sd-ink)!important}
+html[data-theme="dark"] .home-subject-card h3,
+html[data-theme="dark"] .home-section h2,
+html[data-theme="dark"] .home-section h3{color:var(--sd-ink)!important}
+html[data-theme="dark"] .home-subject-card p,
+html[data-theme="dark"] .home-section p,
+html[data-theme="dark"] .home-section .muted{color:var(--sd-muted)!important}
+html[data-theme="dark"] .home-section .text-link{color:#9db9ff!important}
+html[data-theme="dark"] .home-section .subject-icon{filter:brightness(.85)}
+html[data-theme="dark"] .home-section-heading{color:var(--sd-ink)!important}
+html[data-theme="dark"] .intro,
+html[data-theme="dark"] .notice,
+html[data-theme="dark"] .note,
+html[data-theme="dark"] .tip,
+html[data-theme="dark"] .empty,
+html[data-theme="dark"] .detail,
+html[data-theme="dark"] .toolbar,
+html[data-theme="dark"] .filters,
+html[data-theme="dark"] .bar{background:var(--sd-surface)!important;color:var(--sd-ink)!important;border-color:var(--sd-line)!important}
+html[data-theme="dark"] table,
+html[data-theme="dark"] tbody,
+html[data-theme="dark"] td{color:var(--sd-ink)}
+html[data-theme="dark"] tbody tr:nth-child(even),
+html[data-theme="dark"] tbody tr:hover,
+html[data-theme="dark"] tr:hover td{background:var(--sd-soft)!important;color:var(--sd-ink)!important}
+html[data-theme="dark"] .toolbar input,
+html[data-theme="dark"] .toolbar select,
+html[data-theme="dark"] .filters input,
+html[data-theme="dark"] .filters select{background:var(--sd-surface)!important;color:var(--sd-ink)!important;border-color:var(--sd-line)!important}
+html[data-theme="dark"] .tab:not(.active),
+html[data-theme="dark"] .tab-btn:not(.active),
+html[data-theme="dark"] .filter-btn:not(.active){background:var(--sd-surface)!important;color:var(--sd-muted)!important;border-color:var(--sd-line)!important}
+html[data-theme="dark"] .home-why,
+html[data-theme="dark"] .home-section[style*="background"],
+html[data-theme="dark"] section.home-section{background-color:transparent}
+html[data-theme="dark"] .home-subject-card{box-shadow:0 12px 30px rgba(0,0,0,.2)!important}

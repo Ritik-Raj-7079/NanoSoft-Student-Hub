@@ -3,7 +3,7 @@
   const path=(location.pathname.split('/').pop()||'index.html').toLowerCase();
   const groups=[
     {label:'Academics',items:[
-      {label:'Branches',soon:true},{label:'Semesters',soon:true},
+      {label:'Branches',href:'branches.html'},{label:'Semesters',href:'semesters.html'},
       {label:'Subjects',href:'subjects.html'},
       {label:'GTU Syllabus',soon:true}
     ]},

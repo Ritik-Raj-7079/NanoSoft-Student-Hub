@@ -1,0 +1,42 @@
+/* StudyDesk academic directory — standalone mobile-first stylesheet */
+:root{--dir-navy:#061a35;--dir-blue:#183d8b;--dir-gold:#f5c51b;--dir-bg:#f5f7fb;--dir-ink:#17243a;--dir-muted:#65738a;--dir-line:#e1e7f0}
+html{box-sizing:border-box}*,*:before,*:after{box-sizing:inherit}
+body{margin:0;background:var(--dir-bg);color:var(--dir-ink);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;font-size:16px;line-height:1.55}
+.sd-directory{width:min(1120px,calc(100% - 32px));margin:0 auto;padding:30px 0 64px;min-height:70vh;color:var(--dir-ink)}
+.sd-crumb{font-size:13px;color:var(--dir-muted);margin:0 0 20px}.sd-crumb a{color:var(--dir-blue);font-weight:700;text-decoration:none}
+.sd-directory-hero{padding:34px;border-radius:22px;background:linear-gradient(120deg,var(--dir-navy),var(--dir-blue));color:#fff;margin-bottom:26px;box-shadow:0 14px 32px rgba(6,26,53,.13)}
+.sd-directory-hero>span{font-size:11px;font-weight:850;letter-spacing:1.5px;color:var(--dir-gold)}
+.sd-directory-hero h1{font-size:clamp(29px,5vw,43px);line-height:1.15;margin:12px 0;letter-spacing:-.8px;color:#fff}
+.sd-directory-hero p{max-width:680px;color:#e0e9f8;line-height:1.7;margin:0;font-size:15px}
+.sd-directory-tools{display:flex;flex-direction:column;gap:8px;margin:0 0 20px}
+.sd-search-label{font-size:13px;font-weight:750;color:var(--dir-muted)}
+.sd-directory-tools input{width:100%;min-height:48px;padding:12px 15px;border:1px solid var(--dir-line);border-radius:12px;background:#fff;color:var(--dir-ink);font:inherit;font-size:15px;outline:none}
+.sd-directory-tools input:focus{border-color:var(--dir-blue);box-shadow:0 0 0 3px rgba(24,61,139,.12)}
+.sd-directory-grid,.sd-semester-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.sd-directory-card,.sd-semester-card{display:block;border:1px solid var(--dir-line);border-radius:18px;background:#fff;padding:22px;color:var(--dir-ink);box-shadow:0 8px 24px rgba(16,35,65,.06);min-width:0;text-decoration:none}
+.sd-directory-card{display:flex;gap:16px;align-items:flex-start}
+.sd-card-icon{width:52px;height:52px;flex:0 0 52px;display:grid;place-items:center;border-radius:15px;background:#edf2ff;font-size:25px}
+.sd-availability{display:inline-flex;font-size:10px;font-weight:850;letter-spacing:.7px;color:#176b49;background:#e4f7ed;padding:5px 9px;border-radius:20px}
+.sd-availability.muted{color:#66758b;background:#eef1f6}
+.sd-directory-card h2,.sd-semester-card h2{font-size:20px;line-height:1.25;margin:11px 0 8px;color:var(--dir-ink)}
+.sd-directory-card p,.sd-semester-card p{font-size:14px;line-height:1.65;color:var(--dir-muted);margin:0 0 16px}
+.sd-directory-button{display:inline-flex;align-items:center;gap:12px;background:var(--dir-blue);color:#fff;padding:12px 16px;border-radius:10px;font-size:13px;font-weight:800;text-decoration:none}
+.sd-directory-button:hover{background:var(--dir-navy)}
+.sd-semester-card{position:relative;min-height:215px}
+.sd-semester-number{display:block;font-size:38px;line-height:1;font-weight:900;letter-spacing:-1px;color:var(--dir-blue);margin:2px 0 13px}
+.sd-semester-card h2{margin-top:11px}.sd-semester-card.available{border:1px solid rgba(49,94,234,.45);background:linear-gradient(180deg,#fff,#f8faff)}
+.sd-semester-card.upcoming{background:#fbfcfe}
+.sd-semester-link{font-size:13px;font-weight:850;color:var(--dir-blue)}
+.sd-directory-empty,.sd-directory-footnote{padding:16px;border-radius:12px;background:#edf2fa;color:var(--dir-muted);font-size:13px;line-height:1.6;margin-top:18px}
+.sd-directory-footer{padding:22px;text-align:center;background:var(--dir-navy);color:#dce5f3;font-size:12px}
+[hidden]{display:none!important}
+html[data-theme="dark"] body{background:#0b1423;color:#edf2fb}
+html[data-theme="dark"] .sd-directory{color:#edf2fb}
+html[data-theme="dark"] .sd-crumb{color:#aab8cd}
+html[data-theme="dark"] .sd-crumb a,html[data-theme="dark"] .sd-semester-link{color:#a9c1ff}
+html[data-theme="dark"] .sd-directory-card,html[data-theme="dark"] .sd-semester-card{background:#121f32;border-color:#263750;color:#edf2fb}
+html[data-theme="dark"] .sd-directory-card h2,html[data-theme="dark"] .sd-semester-card h2{color:#edf2fb}
+html[data-theme="dark"] .sd-directory-card p,html[data-theme="dark"] .sd-semester-card p{color:#b4c1d4}
+html[data-theme="dark"] .sd-directory-tools input{background:#121f32;border-color:#31445e;color:#edf2fb}
+html[data-theme="dark"] .sd-directory-empty,html[data-theme="dark"] .sd-directory-footnote{background:#17263b;color:#b4c1d4}
+@media(max-width:640px){.sd-directory{width:calc(100% - 24px);padding:22px 0 42px}.sd-directory-hero{padding:24px 21px;border-radius:17px}.sd-directory-hero p{font-size:14px}.sd-directory-grid,.sd-semester-grid{grid-template-columns:1fr;gap:13px}.sd-directory-card{padding:18px;gap:13px}.sd-semester-card{min-height:0;padding:19px}}

@@ -177,7 +177,8 @@ header.sd-global-header{position:sticky!important;top:0!important;z-index:100!im
 .sd-nav-group{position:relative}
 .sd-nav-group>summary{list-style:none}
 .sd-nav-group>summary::-webkit-details-marker{display:none}
-.sd-nav-group>summary span{font-size:15px;color:var(--sd-gold)}
+.sd-nav-group>summary::after{content:"";display:none;width:8px;height:8px;margin-left:2px;border-right:2px solid var(--sd-gold);border-bottom:2px solid var(--sd-gold);transform:rotate(45deg) translateY(-2px)}
+.sd-nav-group[open]>summary::after{display:inline-block;transform:rotate(225deg) translate(-1px,-1px)}
 .sd-nav-panel{position:absolute;top:calc(100% + 8px);left:0;min-width:230px;padding:8px;background:var(--sd-surface);border:1px solid var(--sd-line);border-radius:14px;box-shadow:0 16px 38px rgba(0,0,0,.2);display:grid;gap:3px}
 .sd-nav-panel a,.sd-nav-soon{padding:10px 11px;border-radius:9px;color:var(--sd-ink);font-size:13px}
 .sd-nav-panel a:hover{background:var(--sd-soft);color:var(--sd-blue)}

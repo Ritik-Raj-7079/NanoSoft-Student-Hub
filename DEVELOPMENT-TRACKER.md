@@ -265,3 +265,22 @@ Navigation groups now reflect the agreed sitemap:
 5. Collect user visual feedback before marking M1 accepted.
 
 **Student account architecture:** Account/profile requirements remain scheduled for M4. The navigation shows a clearly labelled “Coming soon” account entry only; no student data is collected and no sign-in simulation is presented.
+
+
+## M1 — Academic hierarchy foundation added (1 January 2027)
+
+Created two mobile-first pages:
+- `branches.html`: searchable branch directory; Computer Engineering is the initial pilot branch.
+- `semesters.html`: searchable semester directory; Semester 3 is available and the other semesters are clearly marked coming soon.
+
+Connected the Academics navigation dropdown to the new Branches and Semesters pages. Existing `subjects.html` remains the Computer Engineering Semester 3 subject directory, preserving the existing subject/resource routes.
+
+Shared directory styling was added to `assets/premium.css`.
+
+**Commits:** `6a46a389` (branches page), `71250d58` (semesters page), `19c64913` (directory styling), `73b83cc8` (navigation links).
+
+**Limitations / next tasks:**
+- The current subject directory is still the existing Semester 3 pilot and is not yet a dynamic branch/semester-driven directory.
+- Add breadcrumb/context consistency and query-aware routing when more branches and semesters are introduced.
+- Verify navigation, search, light/dark theme and page rendering on Android after the latest deployment succeeds.
+- Do not mark the hierarchy complete until these flows are tested end to end.

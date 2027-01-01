@@ -1,56 +1,38 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#101b3d">
-<meta name="description" content="GTU Diploma Computer Engineering Semester 3 subject directory.">
-<title>Semester 3 Subjects | NanoSoft Student Hub</title>
-<style>
-:root{--navy:#101b3d;--blue:#315eea;--ink:#17213b;--muted:#66718a;--line:#e6eaf2;--bg:#f7f9fd;--pale:#eaf0ff}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",sans-serif}a{text-decoration:none;color:inherit}.wrap{width:min(1060px,calc(100% - 32px));margin:auto}
-header{background:var(--navy);color:white}.nav{height:68px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800}.brand small{display:block;color:#b9c7ec;font-size:10px;letter-spacing:1.5px}.back{font-size:13px;color:#dbe3ff}
-main{padding:36px 0 64px}.crumb{font-size:12px;color:var(--muted);margin-bottom:20px}.hero{padding:25px;border-radius:20px;background:linear-gradient(120deg,#172b5b,#315eea);color:white}.tag{font-size:11px;letter-spacing:1px;color:#d7e1ff;font-weight:800}.hero h1{font-size:clamp(28px,6vw,42px);letter-spacing:-1px;margin:10px 0}.hero p{color:#d5def6;line-height:1.65;margin:0;max-width:620px;font-size:14px}
-.tools{display:flex;gap:10px;margin:24px 0 16px}.tools input{width:100%;padding:14px;border:1px solid var(--line);border-radius:12px;font:inherit;outline:none;background:white}.count{font-size:12px;color:var(--muted);margin:0 0 14px}
-.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.subject{background:white;border:1px solid var(--line);border-radius:16px;padding:19px;display:flex;gap:14px;align-items:flex-start}.subject .icon{width:44px;height:44px;flex:0 0 44px;border-radius:13px;background:var(--pale);display:grid;place-items:center;font-size:20px}.subject h2{font-size:16px;margin:2px 0 6px}.subject p{font-size:12px;color:var(--muted);line-height:1.5;margin:0 0 12px}.status{font-size:10px;color:#8a641c;background:#fff3d4;border-radius:20px;padding:5px 8px;font-weight:800;display:inline-block}
-.note{margin-top:22px;padding:15px;border-radius:13px;background:#eef3ff;color:#53617e;font-size:12px;line-height:1.6}.empty{display:none;padding:26px;text-align:center;background:white;border-radius:14px;color:var(--muted)}
-footer{background:white;border-top:1px solid var(--line);padding:20px 0;color:var(--muted);font-size:12px}
-@media(max-width:600px){.grid{grid-template-columns:1fr}.hero{padding:21px}.subject{padding:16px}.nav{height:62px}}
-
-/* StudyDesk visual system */
-:root{--sd-navy:#101b3d;--sd-blue:#315eea;--sd-bg:#f5f7fc;--sd-surface:#fff;--sd-ink:#17213b;--sd-muted:#68738b;--sd-line:#e4e9f2;--sd-soft:#edf2ff;--sd-shadow:0 12px 35px rgba(20,39,82,.07)}
-html[data-theme="dark"]{--sd-bg:#0d1425;--sd-surface:#151f34;--sd-ink:#edf2ff;--sd-muted:#aab6cc;--sd-line:#293650;--sd-soft:#1d2b49;color-scheme:dark}
-html{scroll-behavior:smooth}body{background:var(--sd-bg)!important;color:var(--sd-ink)!important;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif!important;transition:background .2s,color .2s}
-header{background:var(--sd-surface)!important;color:var(--sd-ink)!important;border-bottom:1px solid var(--sd-line);position:sticky;top:0;z-index:30;box-shadow:0 3px 18px rgba(20,39,82,.04)}
-header .nav{height:72px!important;display:flex;align-items:center;gap:20px}.sd-brand{display:flex;align-items:center;gap:9px;font-weight:800;min-width:0}.sd-brand img{width:156px;height:auto;display:block}.sd-brand small{display:block;color:var(--sd-muted)!important;font-size:9px!important;letter-spacing:1.55px;margin-top:3px}
-.sd-navlinks{display:flex;align-items:center;gap:22px;margin-left:auto}.sd-navlinks a{font-size:13px;font-weight:650;color:var(--sd-muted)!important}.sd-navlinks a:hover{color:var(--sd-blue)!important}.sd-actions{display:flex;align-items:center;gap:9px}.sd-iconbtn{width:38px;height:38px;border:1px solid var(--sd-line);border-radius:11px;background:var(--sd-surface);color:var(--sd-ink);font-size:17px;display:grid;place-items:center;cursor:pointer}.sd-menu{display:none}
-.card,.subject,.unit,.progress,.empty,.searchbox,.toolbar input,.tools input{background:var(--sd-surface)!important;color:var(--sd-ink)!important;border-color:var(--sd-line)!important;box-shadow:var(--sd-shadow)}.card p,.subject p,.unit ul,.hours,.crumb,.count{color:var(--sd-muted)!important}.card,.subject,.unit{border-radius:17px!important}.subject .icon,.card .icon{background:var(--sd-soft)!important}.status{background:var(--sd-soft)!important;color:var(--sd-blue)!important}.notice,.note,.panel{background:var(--sd-soft)!important;border-color:var(--sd-line)!important;color:var(--sd-ink)!important}.notice p,.note,.panel p{color:var(--sd-muted)!important}footer{background:var(--sd-surface)!important;color:var(--sd-muted)!important;border-color:var(--sd-line)!important}.btn.primary{background:var(--sd-blue)!important;color:#fff!important}input{color:var(--sd-ink)!important}input::placeholder{color:var(--sd-muted)!important}a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #78a1ff;outline-offset:3px}
-@media(max-width:680px){header .nav{height:64px!important}.sd-brand img{width:132px}.sd-navlinks{display:none;position:absolute;top:64px;left:0;right:0;padding:16px 20px;background:var(--sd-surface);border-bottom:1px solid var(--sd-line);box-shadow:var(--sd-shadow);flex-direction:column;align-items:flex-start;gap:16px}.sd-navlinks.open{display:flex}.sd-menu{display:grid}.sd-actions{margin-left:auto}.hero{padding-top:43px!important;padding-bottom:48px!important}.hero h1{font-size:clamp(32px,9vw,46px)!important}}
-</style>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#061A35">
+<meta name="description" content="Browse subjects in the currently available StudyDesk academic pathway.">
+<title>Subjects | StudyDesk</title>
 <link rel="stylesheet" href="assets/premium.css">
+<link rel="stylesheet" href="assets/directory.css?v=3">
 </head>
 <body>
-<header><div class="wrap nav"><a class="sd-brand" href="index.html" aria-label="StudyDesk home"><img src="assets/studydesk-logo.svg" alt="StudyDesk"></a><a class="back" href="index.html">← Home</a></div></header>
-<main class="wrap">
-<div class="crumb"><a href="index.html">Home</a> / GTU Diploma / Computer Engineering / Semester 3</div>
-<section class="hero"><span class="tag">GTU DIPLOMA · COMPUTER ENGINEERING</span><h1>Semester 3 subjects</h1><p>Your subject directory is here. Choose a subject to see its study resources as they become available.</p></section>
-<div class="tools"><input id="filter" type="search" placeholder="Search a subject..." aria-label="Search subjects"></div>
-<p class="count" id="count">6 subjects in this pilot semester</p>
-<section class="grid" id="subjects">
-<article class="subject" data-key="data structures ds"><span class="icon">🧩</span><div><h2>Data Structures</h2><p>Core data organisation techniques, algorithms and problem-solving.</p><a class="status" href="ds-resources.html">NOTES · Q&amp;A · IMPs →</a></div></article>
-<article class="subject" data-key="relational database management system rdbms database"><span class="icon">🗄️</span><div><h2>Relational Database Management System</h2><p>Relational data, SQL, database design and PL/SQL fundamentals.</p><a class="status" href="rdbms-resources.html">NOTES · Q&amp;A · IMPs →</a></div></article>
-<article class="subject" data-key="fundamentals of operating system os"><span class="icon">⚙️</span><div><h2>Fundamentals of Operating System</h2><p>Operating-system concepts, processes, memory and file management.</p><a class="status" href="question-bank.html?subject=Fundamentals%20of%20Operating%20System">VIEW QUESTIONS →</a> <a class="status" href="fos-resources.html">NOTES · Q&amp;A · IMPs →</a></div></article>
-<article class="subject" data-key="computer networks cn networking"><span class="icon">🌐</span><div><h2>Computer Networks</h2><p>Network models, protocols, addressing, transmission and security.</p><a class="status" href="cn-resources.html">NOTES · Q&amp;A · IMPs →</a></div></article>
-<article class="subject" data-key="digital electronics fundamentals def electronics di03000011"><span class="icon">🔌</span><div><h2>Digital Electronics Fundamentals</h2><p>Course code: DI03000011 · Number systems, logic gates, Boolean algebra and digital circuits.</p><a class="status" href="def-resources.html">NOTES · Q&amp;A · IMPs →</a></div></article>
-<article class="subject" data-key="responsive web page design rwpd di03000061"><span class="icon">📱</span><div><h2>Responsive Web Page Design</h2><p>Course code: DI03000061 · Responsive layouts, HTML, CSS and mobile-friendly web design.</p><a class="status" href="rwpd-resources.html">NOTES · Q&amp;A · IMPs →</a></div></article>
+<header></header>
+<main class="sd-directory">
+<div class="sd-crumb"><a href="index.html">Home</a> / <a href="branches.html">Branches</a> / <a href="semesters.html?branch=computer-engineering">Computer Engineering</a> / Semester 3 / Subjects</div>
+<section class="sd-directory-hero"><span id="subjectEyebrow">COMPUTER ENGINEERING · SEMESTER 3</span><h1 id="subjectHeading">Explore your subjects</h1><p id="subjectIntro">Choose a subject to open its study resources, question practice and learning materials. This is the first StudyDesk academic pathway; more branches and semesters will be added as their content is prepared.</p></section>
+<div class="sd-directory-tools"><label class="sd-search-label" for="subjectSearch">Find a subject</label><input id="subjectSearch" type="search" placeholder="Search subjects..." autocomplete="off"></div>
+<p class="sd-directory-footnote" id="subjectCount">6 subjects currently available in this pathway.</p>
+<section class="sd-directory-grid" id="subjectGrid">
+<article class="sd-directory-card" data-search="data structures ds algorithms"><div class="sd-card-icon">🧩</div><div class="sd-card-body"><span class="sd-availability">AVAILABLE</span><h2>Data Structures</h2><p>Data organisation, algorithms and problem-solving techniques.</p><a class="sd-directory-button" href="ds-resources.html">Open resources <span>→</span></a></div></article>
+<article class="sd-directory-card" data-search="relational database management system rdbms database sql"><div class="sd-card-icon">🗄️</div><div class="sd-card-body"><span class="sd-availability">AVAILABLE</span><h2>Relational Database Management System</h2><p>Relational data, SQL, database design and PL/SQL fundamentals.</p><a class="sd-directory-button" href="rdbms-resources.html">Open resources <span>→</span></a></div></article>
+<article class="sd-directory-card" data-search="fundamentals of operating system os operating systems"><div class="sd-card-icon">⚙️</div><div class="sd-card-body"><span class="sd-availability">AVAILABLE</span><h2>Fundamentals of Operating System</h2><p>Operating-system concepts, processes, memory and file management.</p><a class="sd-directory-button" href="fos-resources.html">Open resources <span>→</span></a></div></article>
+<article class="sd-directory-card" data-search="computer networks cn networking"><div class="sd-card-icon">🌐</div><div class="sd-card-body"><span class="sd-availability">AVAILABLE</span><h2>Computer Networks</h2><p>Network models, protocols, addressing, transmission and security.</p><a class="sd-directory-button" href="cn-resources.html">Open resources <span>→</span></a></div></article>
+<article class="sd-directory-card" data-search="digital electronics fundamentals def electronics"><div class="sd-card-icon">🔌</div><div class="sd-card-body"><span class="sd-availability">AVAILABLE</span><h2>Digital Electronics Fundamentals</h2><p>Number systems, logic gates, Boolean algebra and digital circuits.</p><a class="sd-directory-button" href="def-resources.html">Open resources <span>→</span></a></div></article>
+<article class="sd-directory-card" data-search="responsive web page design rwpd html css"><div class="sd-card-icon">📱</div><div class="sd-card-body"><span class="sd-availability">AVAILABLE</span><h2>Responsive Web Page Design</h2><p>Responsive layouts, HTML, CSS and mobile-friendly web design.</p><a class="sd-directory-button" href="rwpd-resources.html">Open resources <span>→</span></a></div></article>
 </section>
-<div class="empty" id="empty">No subjects match your search.</div>
-<div class="note"><strong>Content note:</strong> This is the initial subject directory. Detailed notes, question banks and practical resources will be published after their syllabus and usage permissions are checked.</div>
+<p class="sd-directory-empty" id="subjectEmpty" hidden>No matching subject found. Try another search.</p>
 </main>
-<footer><div class="wrap">© <span id="year"></span> NanoSoft Student Hub · Learn better. Build your future.</div></footer>
+<footer class="sd-directory-footer">© <span class="sd-year"></span> StudyDesk · A NanoSoft Product</footer>
 <script>
-const input=document.getElementById('filter'),items=[...document.querySelectorAll('.subject')],empty=document.getElementById('empty'),count=document.getElementById('count');
-input.addEventListener('input',()=>{const q=input.value.trim().toLowerCase();let shown=0;items.forEach(item=>{const match=(item.dataset.key+' '+item.innerText).toLowerCase().includes(q);item.hidden=!match;if(match)shown++});empty.style.display=shown?'none':'block';count.textContent=shown+' subject'+(shown===1?'':'s')+' found'});
-document.getElementById('year').textContent=new Date().getFullYear();
+const input=document.getElementById('subjectSearch'),cards=[...document.querySelectorAll('.sd-directory-card')],empty=document.getElementById('subjectEmpty'),count=document.getElementById('subjectCount');
+function filterSubjects(){const q=input.value.trim().toLowerCase();let shown=0;cards.forEach(card=>{const match=(card.dataset.search+' '+card.innerText).toLowerCase().includes(q);card.hidden=!match;if(match)shown++});empty.hidden=shown!==0;count.textContent=q?shown+' matching subject'+(shown===1?'':'s')+' found.':'6 subjects currently available in this pathway.'}
+input.addEventListener('input',filterSubjects);
+document.querySelector('.sd-year').textContent=new Date().getFullYear();
+const params=new URLSearchParams(location.search),branch=params.get('branch'),semester=params.get('semester');
+if(branch&&branch!=='computer-engineering'){document.getElementById('subjectEyebrow').textContent='ACADEMIC PATHWAY';document.getElementById('subjectHeading').textContent='Subjects are being prepared';document.getElementById('subjectIntro').textContent='This branch pathway is not available yet. Please return to the academic directory to explore currently available learning paths.';document.getElementById('subjectGrid').hidden=true;document.getElementById('subjectSearch').disabled=true;count.textContent='No subjects published for this pathway yet.'}
 </script>
-<script>(function(){const root=document.documentElement;const saved=localStorage.getItem('studydesk-theme');if(saved)root.dataset.theme=saved;document.querySelectorAll('header .nav').forEach(nav=>{if(nav.querySelector('.sd-actions'))return;const links=document.createElement('nav');links.className='sd-navlinks';links.innerHTML='<a href="index.html">Explore</a><a href="subjects.html">Semester 3</a><a href="subjects.html#subjects">Subjects</a><a href="notes.html">Study Notes</a><a href="question-bank.html">Question Bank</a><a href="index.html#resources">Resources</a>';const actions=document.createElement('div');actions.className='sd-actions';const theme=document.createElement('button');theme.className='sd-iconbtn';theme.type='button';theme.setAttribute('aria-label','Toggle dark mode');theme.textContent=root.dataset.theme==='dark'?'☀':'☾';theme.addEventListener('click',()=>{root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';localStorage.setItem('studydesk-theme',root.dataset.theme);theme.textContent=root.dataset.theme==='dark'?'☀':'☾'});const menu=document.createElement('button');menu.className='sd-iconbtn sd-menu';menu.type='button';menu.setAttribute('aria-label','Open navigation');menu.textContent='☰';menu.addEventListener('click',()=>links.classList.toggle('open'));actions.append(theme,menu);nav.append(links,actions)});})();</script>
 <script src="assets/navigation.js" defer></script>
 </body></html>

@@ -386,3 +386,19 @@ Deployment must be verified before treating the change as live.
 **Next:** Review branch/semester query handling and convert the pilot directory into data-driven branch → semester → subject routing as additional branches and semesters are added. Then begin the resource-library consolidation and actual PDF production/upload workflow.
 
 **Verification:** Source committed; GitHub Actions deployment and Android review are still required before marking this step complete.
+
+
+## FOS chapter structure correction — 2 January 2027
+
+**Issue:** The FOS subject resource page showed five broad unit rows, so individual chapters/topics were not visible.
+
+**Implemented:**
+- Expanded the FOS resource catalogue into five named units and individual chapter/topic entries (34 total).
+- Notes, Q&A and IMPORTANTs now each have chapter-level rows generated from the same unit/chapter structure.
+- Unit filter and search match unit names, chapter titles and descriptions.
+- Notes retain a short coverage description; Q&A and IMPORTANTs use chapter titles without an extra content column.
+- PDF actions remain unavailable until real PDF files are created and uploaded; no fake download links added.
+
+**Commit:** `1bc7a1b`.
+
+**Important verification note:** The chapter list is a structured working outline based on the topics currently present in the FOS resource page and the previously discussed course topics. It must be checked line-by-line against the current official GTU DI03000041 syllabus before being labelled the definitive syllabus chapter list. Deployment and Android testing remain pending.

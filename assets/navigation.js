@@ -18,8 +18,8 @@
       {label:'Tutorials',soon:true},{label:'Videos',soon:true}
     ]},
     {label:'About',items:[
-      {label:'About Us',href:'index.html#why-studydesk'},
-      {label:'Contact',soon:true}
+      {label:'About Us',href:'about-us.html'},
+      {label:'Contact',href:'contact.html'}
     ]}
   ];
   const header=document.querySelector('header');

@@ -424,3 +424,12 @@ Deployment must be verified before treating the change as live.
 **Commit:** `5e03487`.
 
 **Verification:** Source inspection confirms five top-level unit entries and no nested chapter arrays. GitHub Actions deployment and live Android visual verification are pending.
+
+
+## Standard resource table headings across all subjects — 2 January 2027
+
+**Implemented:** Standardised the resource table headings on all six subject resource pages. Every page now uses `UNIT`, `RESOURCE / UNIT`, and `PDF`; the Notes tab additionally uses `DESCRIPTION / COVERAGE`. Q&A and IMPORTANTs retain no content/description column, as previously requested. FOS already had the correct headings and was left unchanged.
+
+**Commits:** DS `22341cb`; RDBMS `77cc686`; CN `a7dc090`; DEF `6a3df70`; RWPD `81d6604`; FOS unchanged.
+
+**Verification:** Source inspection confirms matching headings on all six subject resource pages. Deployment and Android review pending.

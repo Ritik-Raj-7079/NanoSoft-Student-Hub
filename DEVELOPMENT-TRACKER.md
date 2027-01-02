@@ -433,3 +433,14 @@ Deployment must be verified before treating the change as live.
 **Commits:** DS `22341cb`; RDBMS `77cc686`; CN `a7dc090`; DEF `6a3df70`; RWPD `81d6604`; FOS unchanged.
 
 **Verification:** Source inspection confirms matching headings on all six subject resource pages. Deployment and Android review pending.
+
+
+## FOS syllabus alignment — 2 January 2027
+
+**Source checked:** Gujarat Technological University official DI03000041 syllabus, effective academic year 2024–25. The course content is organised into five units: (1) Introduction of Operating System; (2) Concepts of Process; (3) Memory Management; (4) Files System; (5) Unix/Linux Operating System. Official syllabus: https://s3-ap-southeast-1.amazonaws.com/gtusitecirculars/Syallbus/DI03000041.pdf.
+
+**Implemented:** Updated the five FOS unit descriptions in `fos-resources.html` to match the official syllabus terminology and coverage. Removed unsupported additions from the earlier draft. The page remains unit-wise with one row per unit in Notes, Q&A and IMPORTANTs. Unit II StudyDesk PDF drafts exist in the file library but are not yet published as public repository downloads. The remaining units' PDFs still need to be prepared.
+
+**Commit:** `f395e78`.
+
+**Verification:** Source data was re-fetched and checked against the official syllabus. GitHub Pages deployment and mobile visual testing remain pending.

@@ -456,3 +456,30 @@ Deployment must be verified before treating the change as live.
 **Audit:** All three files have StudyDesk/NanoSoft branding, the correct course code DI03000041, and Unit II identification. They are original StudyDesk files, distinct from the Leaf Drive Academy reference material. The three PDFs are ready for content/layout review, but must not be described as published website downloads yet. The repository's PDF rows remain in the unpublished state until the binary files are added to the repository and the live links are verified.
 
 **Next action:** Review the three PDFs on Android, then publish the approved binary PDFs to the repository and replace the Unit II placeholder states in all three FOS resource tabs with working links. After that, prepare Unit I and proceed unit by unit.
+
+
+## M2 content-quality update — FOS Unit II expanded document drafts (2 January 2027)
+
+Prepared a revised set of Unit II drafts in response to the requested higher content standard. These are review drafts and are **not yet published to the website**.
+
+- **Detailed Notes:** 8 pages. Expanded explanations of program/process/thread, process states, PCB, scheduling criteria, FCFS/SJF/Round Robin, schedulers, context switching, synchronisation, race condition, critical section and deadlock. Includes labelled process-state, PCB, queue and Gantt-chart figures, comparison tables, formulas and a worked FCFS example.
+- **Question Bank & Model Answers:** 6 pages. Thirteen questions with structured answers, definitions, numbered explanations, comparison tables, process/PCB figures and a worked FCFS calculation.
+- **Important Questions:** 3 pages. Unit II questions grouped into Very Important, Important and Additional Practice, plus diagram/numerical practice and a revision checklist.
+
+**Branding requirement applied:** every page has a pale StudyDesk open-book mark and StudyDesk wordmark watermark, with a StudyDesk / A NanoSoft Product running header and unit/course footer. The watermark was checked on a rendered page to ensure it remains light enough not to obstruct the text.
+
+**Quality boundary:** These drafts cover the Unit II topics represented in the existing StudyDesk draft materials. Before publication, verify each topic against the current official GTU syllabus and teacher guidance, proofread all calculations/figures, and obtain the user's Android PDF review.
+
+**Pending before publication:**
+1. User review of the three PDFs on Android.
+2. Incorporate any content, layout or branding corrections.
+3. Upload the approved binary PDFs to the repository using a binary-capable Git operation.
+4. Update the Unit II rows on `fos-resources.html` with real View/Download links only after upload.
+5. Verify the GitHub Actions deployment and test all three links on the live page.
+
+**Draft files created (not committed to the repository):**
+- `StudyDesk_FOS_Unit_II_Detailed_Notes_Expanded_final.pdf`
+- `StudyDesk_FOS_Unit_II_Question_Bank_Model_Answers_Expanded_final.pdf`
+- `StudyDesk_FOS_Unit_II_Important_Questions_Expanded_final.pdf`
+
+**Status:** M2 has started with content preparation; website publication remains pending.

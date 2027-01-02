@@ -402,3 +402,14 @@ Deployment must be verified before treating the change as live.
 **Commit:** `1bc7a1b`.
 
 **Important verification note:** The chapter list is a structured working outline based on the topics currently present in the FOS resource page and the previously discussed course topics. It must be checked line-by-line against the current official GTU DI03000041 syllabus before being labelled the definitive syllabus chapter list. Deployment and Android testing remain pending.
+
+
+## FOS renderer correction — 2 January 2027
+
+**User-reported issue:** The previous chapter data update did not visibly change the FOS page. Inspection found that the JavaScript renderer declaration contained a literal escaped newline (`\\nfunction render()`) rather than a real line break, preventing the script from parsing and rendering the chapter rows.
+
+**Fix:** Replaced the escaped sequence with a real newline and corrected the displayed chapter count to 33. The existing chapter/unit data and Notes, Q&A and IMPORTANTs chapter-wise rendering are retained.
+
+**Commit:** `ef027ee`.
+
+**Verification:** Source inspection confirms the malformed escaped newline is absent. GitHub Actions deployment and live Android verification are pending.

@@ -413,3 +413,14 @@ Deployment must be verified before treating the change as live.
 **Commit:** `ef027ee`.
 
 **Verification:** Source inspection confirms the malformed escaped newline is absent. GitHub Actions deployment and live Android verification are pending.
+
+
+## FOS unit-wise format alignment — 2 January 2027
+
+**User clarification:** FOS should use the same unit-wise layout as the other subject resource pages, not individual chapter/topic rows.
+
+**Implemented:** Replaced the nested chapter data with exactly five unit entries. Notes, Q&A and IMPORTANTs each show one resource row per unit, matching the Data Structures, RDBMS, Computer Networks, Digital Electronics and RWPD resource-page structure. Unit contents remain in the Notes coverage column; the Q&A and IMPORTANTs tables do not add a contents column. Search and unit filtering remain available. Removed the chapter-count badge and updated the page copy to describe unit-wise resources.
+
+**Commit:** `5e03487`.
+
+**Verification:** Source inspection confirms five top-level unit entries and no nested chapter arrays. GitHub Actions deployment and live Android visual verification are pending.

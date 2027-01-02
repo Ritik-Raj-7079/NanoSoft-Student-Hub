@@ -444,3 +444,15 @@ Deployment must be verified before treating the change as live.
 **Commit:** `f395e78`.
 
 **Verification:** Source data was re-fetched and checked against the official syllabus. GitHub Pages deployment and mobile visual testing remain pending.
+
+
+## FOS Unit II PDF production audit — 2 January 2027
+
+**Existing StudyDesk PDFs located and materialized for review:**
+- `FOS_Unit_2_Detailed_Notes.pdf` — 5 pages, approximately 9,608 extracted text characters.
+- `FOS_Unit_2_Question_Bank_Model_Answers.pdf` — 4 pages, approximately 8,679 extracted text characters.
+- `FOS_Unit_2_Important_Questions.pdf` — 3 pages, approximately 3,006 extracted text characters.
+
+**Audit:** All three files have StudyDesk/NanoSoft branding, the correct course code DI03000041, and Unit II identification. They are original StudyDesk files, distinct from the Leaf Drive Academy reference material. The three PDFs are ready for content/layout review, but must not be described as published website downloads yet. The repository's PDF rows remain in the unpublished state until the binary files are added to the repository and the live links are verified.
+
+**Next action:** Review the three PDFs on Android, then publish the approved binary PDFs to the repository and replace the Unit II placeholder states in all three FOS resource tabs with working links. After that, prepare Unit I and proceed unit by unit.
